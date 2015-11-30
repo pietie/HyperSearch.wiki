@@ -2,7 +2,7 @@
 
 1. Extract files to a location of your choice
 2. Run **HyperSearch.exe**
-3. Open HyperSearch by double clicking its icon on the system tray or press **F10** to bring up the Settings window.
+3. Open HyperSearch by double clicking its icon on the system tray and click the Settings button. Alternatively you can just press **F10** to bring up the Settings window directly.
 4. Configure the settings to your preference. Exiting the Settings window will save all your changes.
 
 #### Important default key bindings
